@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+jupyter-env/
+mlops-env/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Model files
+models/*.pkl
+models/*.joblib
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
